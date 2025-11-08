@@ -1,0 +1,5 @@
+﻿Build started at 22:56...
+1>------ Build started: Project: hierarchical inheritance, Configuration: Debug Any CPU ------
+1>  hierarchical inheritance -> C:\Users\ROHAN KULKARNI\OneDrive\Desktop\.net\c#basics\hierarchical inheritance\hierarchical inheritance\bin\Debug\hierarchical inheritance.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 22:56 and took 02.453 seconds ==========
